@@ -1,10 +1,108 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Nursetech</title>
-  </head>
-  <body>
-    <h1>Nursetech</h1>
-    <p>Sistema de gestão hospitalar</p>
-  </body>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NurseTech</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f6fc;
+  color: #17365d;
+}
+header {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+nav {
+  background: #0077b6;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
+main {
+  padding: 25px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #0077b6;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+h2 {
+  color: #003366;
+}
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header id="inicio">
+<h1>✚ NurseTech</h1>
+<p>Tecnologia e inovação na enfermagem</p>
+</header>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#leitos">Leitos</a>
+<a href="#plantoes">Plantões</a>
+<a href="#enfermagem">Enfermagem</a>
+</nav>
+
+<main>
+<h2>Bem-vindo ao NurseTech</h2>
+<p>Integrando tecnologia, enfermagem e qualidade na assistência ao paciente.</p>
+
+<div class="cards">
+
+<div class="card" id="leitos">
+<h2>Gestão de Leitos</h2>
+<p>Organização e gerenciamento de leitos hospitalares.</p>
+</div>
+
+<div class="card" id="plantoes">
+<h2>Plantões</h2>
+<p>Organização de escalas e equipes de enfermagem.</p>
+</div>
+
+<div class="card" id="enfermagem">
+<h2>Enfermagem</h2>
+<p>Tecnologia aplicada à rotina dos profissionais de saúde.</p>
+</div>
+
+<div class="card">
+<h2>Segurança</h2>
+<p>Qualidade e segurança na assistência ao paciente.</p>
+</div>
+
+</div>
+</main>
+
+<footer>
+<p>NurseTech © 2026</p>
+<p>Desenvolvido por Viviane Vicente</p>
+</footer>
+
+</body>
 </html>
+
